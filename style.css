@@ -1,0 +1,113 @@
+:root {
+    --page-bg: #F4F7FB;
+    --surface-color: #FFFFFF;
+    --primary-color: #5d8af1;
+    --text-color: #172B4D;
+    --muted-color: #64748B;
+    --border-color: #E2E8F0;
+
+    --priority-high-bg: #FEE2E2;
+    --priority-high-text: #B42318;
+
+    --priority-medium-bg: #FEF3C7;
+    --priority-medium-text: #92400E;
+
+    --priority-low-bg: #DCFCE7;
+    --priority-low-text: #166534;
+}
+body{
+    background-color: var(--page-bg);
+    margin: 0px;
+    font-family:Arial, sans-serif;
+}
+header {
+    display: flex;
+    justify-content:space-between;
+    align-items:center; 
+    background-color: var(--surface-color);
+    padding: 10px;
+}
+#form{
+    display: flex;
+    gap: 10px;
+    align-items:center;
+}
+
+header h1{
+    color :var(--text-color);
+}
+
+button {
+    color :var(--surface-color);
+    background-color: var(--primary-color);
+    border-radius: 5px;
+    padding: 5px;
+    border: 1px solid var(--border-color);
+    box-shadow: 3px 3px 3px var(--border-color) ;
+    cursor:pointer;
+    font-size: 12px;
+    font-weight:600;
+}
+
+.kanban-board {
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 10px;
+}
+
+.kanban-column{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    background-color: var(--surface-color);
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: 5px 5px 5px var(--border-color) ;
+    padding: 10px;
+}
+.task-meta{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+}
+
+.priority-high{
+    color:var(--priority-high-text);
+    background-color: var(--priority-high-bg);
+    border-radius: 5px;
+    padding: 5px;
+}
+.priority-medium{
+    color:var(--priority-medium-text);
+    background-color: var(--priority-medium-bg);
+    border-radius: 5px;
+    padding: 5px;
+}
+.priority-low{
+    color: var(--priority-low-text);
+    background-color: var(--priority-low-bg);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+@media (max-width: 700px){
+    .kanban-board{
+        grid-template-columns: 1fr ;
+    }
+    header{
+        flex-wrap: wrap;
+        padding: 5px;
+        gap: 5px;
+    }
+    #form{
+        flex-wrap: wrap;
+    }
+}
