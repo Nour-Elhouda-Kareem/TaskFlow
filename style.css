@@ -62,6 +62,12 @@ button {
     gap: 10px;
 }
 
+.kanban-column span{
+    color: var(--muted-color);
+    font-size: small;
+    font-weight: 500;
+}
+
 .task-card {
     display: flex;
     flex-direction: column;
