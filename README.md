@@ -64,3 +64,16 @@ This project currently focuses on the HTML structure and CSS layout. The task fo
 **Nour El Houda Kareem**
 
 [GitHub](https://github.com/Nour-Elhouda-Kareem)
+
+
+## Internship
+
+This project was built as part of the remote [Full Stack Web Development Internship](https://www.skill-me-intern.in/internships/full-stack-web-development) at [SkillMe](https://www.skill-me-intern.in/).
+
+The Week 1 milestone (Kanban Board Layout with HTML & CSS) has been reviewed and approved by the SkillMe team.
+
+[![SkillMe Web Development Internship](https://img.shields.io/static/v1?label=SkillMe&message=Week%201%20Approved&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=4129)
+
+**Verified Proof of Work:**
+
+https://www.skill-me-intern.in/portfolio.html?student_id=4129
